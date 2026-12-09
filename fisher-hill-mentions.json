@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-09",
   "source": "WPCNA (Council of Neighborhood Associations) meeting minutes — wp-cna.org/agendas",
   "scanned": [
     "https://img1.wsimg.com/blobby/go/9af9db1d-be96-4dfe-bdfb-bcff6ea7f7c0/CNA%20Meeting%20Minutes%2003-10-26.pdf",
@@ -30,9 +30,24 @@
     "https://wp-cna.org/assets/docs/cna-2-13-24-meeting-minutes.pdf",
     "https://wp-cna.org/assets/docs/wpcna-bylaws.pdf",
     "https://wp-cna.org/assets/docs/051226%20CNA%20Meeting%20MInutes.pdf",
-    "https://wp-cna.org/assets/docs/090826%20CNA%20Meeting%20Minutes.pdf"
+    "https://wp-cna.org/assets/docs/090826%20CNA%20Meeting%20Minutes.pdf",
+    "https://wp-cna.org/assets/docs/101426%20CNA%20Meeting%20Minutes.pdf"
   ],
   "mentions": [
+    {
+      "date": "2026-10-14",
+      "label": "October 14, 2026",
+      "meeting": "CNA meeting minutes",
+      "summary": "…million. c. Discussion about the parking situation in the city (the need for more convenient parking.) M Dalton reported that White Plains Hospital (WPH) is will be starting construction on a new parking facility on the west side of Post Rd. directly across the street from current emergency department. The garage will have something like 2750 spaces primarily for hospital employees. Approximately 250 spaces…",
+      "terms": [
+        "Fisher Hill",
+        "Post Road",
+        "Bank St",
+        "White Plains Hospital"
+      ],
+      "pdf": "https://wp-cna.org/assets/docs/101426%20CNA%20Meeting%20Minutes.pdf",
+      "auto": true
+    },
     {
       "date": "2026-09-08",
       "label": "September 8, 2026",
